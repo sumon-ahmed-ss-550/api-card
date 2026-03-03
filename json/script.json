@@ -1,0 +1,23 @@
+[
+  {
+    "id": 101,
+    "name": "john doe",
+    "age": 25,
+    "nationality": "bangladesh",
+    "language": ["bengali", "english", "hindi"]
+  },
+  {
+    "id": 102,
+    "name": "maxwell",
+    "age": 30,
+    "nationality": "australia",
+    "language": ["bengali", "english", "hindi"]
+  },
+  {
+    "id": 103,
+    "name": "chris gayle",
+    "age": 50,
+    "nationality": "west indies",
+    "language": ["bengali", "english", "hindi"]
+  }
+]
